@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.pantelihail.mariposa",
+        "sha256_cert_fingerprints": ["F2:45:BD:F7:5B:DD:C3:3F:7F:8E:E0:D5:59:72:4B:5A:AD:7C:FF:55:DE:61:8C:51:83:BD:19:56:8D:AC:81:5E"]
+      }
+    }]
